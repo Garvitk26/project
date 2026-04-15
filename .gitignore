@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.npm-cache/
+node-v18.19.0-darwin-arm64/
+node-v18.19.0-darwin-arm64.tar.gz
